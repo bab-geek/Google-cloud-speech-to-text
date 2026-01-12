@@ -177,4 +177,3 @@ Modified `languageCode` to "fr" and audio URI to French sample file
 - **Permission Problems:** Check Cloud Storage bucket permissions for audio files
 
 ---
-*Note: This lab uses temporary Google Cloud credentials. For production use, implement proper authentication and security measures.*
